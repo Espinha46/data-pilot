@@ -6,7 +6,7 @@ Projeto do desafio da DIO (formação Santander, Dados com Python e IA).
 
 ## De onde vêm os dados
 
-`data/sales.csv` é fictício: o app cria o arquivo na primeira execução, com o `scripts/gerar_vendas.py` e semente fixa. Vem sujo de propósito: data em dois formatos, status escrito de vários jeitos e pedido duplicado. O app limpa isso e salva em `data/sales_limpo.csv` (separador `;`, vírgula decimal).
+Os dados de vendas são fictícios. O app gera a planilha na primeira execução com o `scripts/gerar_vendas.py`, usando semente fixa. Ela vem suja de propósito: data em dois formatos, status escrito de vários jeitos e pedido duplicado. O app limpa tudo e salva uma versão tratada, com separador `;` e vírgula decimal.
 
 ## Como rodar
 
