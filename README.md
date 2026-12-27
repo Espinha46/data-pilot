@@ -12,7 +12,7 @@ Projeto do desafio da DIO (formação Santander, Dados com Python e IA).
 
 ```bash
 python -m venv .venv
-.venvScriptsactivate        # Linux/Mac: source .venv/bin/activate
+.venv\Scripts\activate        # Linux/Mac: source .venv/bin/activate
 pip install -r requirements.txt
 copy .env.example .env        # Linux/Mac: cp .env.example .env
 streamlit run app.py
